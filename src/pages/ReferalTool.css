@@ -1,0 +1,123 @@
+.product-card {
+  margin-bottom: 24px;
+}
+
+.product-card h3, .discount-card h3 {
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 30px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.red { color: red; }
+
+.select-input {
+  background: white;
+}
+
+.help-text {
+  font-size: 11px;
+  color: #8A8A8A;
+  margin-top: 4px;
+  display: block;
+}
+
+.product-details-flex {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 20px;
+}
+
+.product-image-container img {
+  width: 200px;
+  height: 200px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.links-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+}
+
+.link-row label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.copy-input-group {
+  display: flex;
+  gap: 15px;
+}
+
+.copy-input-group input {
+  flex: 1;
+  background: #F8F8F8;
+  border: 1px solid #E0E0E0;
+  border-radius: 8px;
+  padding: 10px 15px;
+  color: #555;
+  outline: none;
+}
+
+.copy-btn {
+  width: 120px;
+}
+
+.note-text {
+  font-size: 12px;
+  font-style: italic;
+  color: #333;
+}
+
+/* Mini Stats */
+.mini-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.mini-stat {
+  padding: 15px 20px;
+}
+
+.mini-stat .label {
+  font-size: 13px;
+  color: #555;
+}
+
+.val-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--primary-green);
+  margin-top: 10px;
+}
+
+.icon-box {
+  background: #EAF2EA;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  border-radius: 50%;
+}

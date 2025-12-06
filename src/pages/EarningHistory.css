@@ -1,0 +1,51 @@
+.header-actions-right {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.table-search.bg-gray {
+    background: #F3F3F3;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    width: 200px;
+}
+
+.icon-btn {
+    background: #F3F3F3;
+    border: none;
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.product-cell {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.product-cell .thumb {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.status-paid {
+    color: #00B69B;
+    background: #EAFBF7;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+.status-pending {
+    color: #FF5B5B;
+    background: #FFF2F2;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-weight: 500;
+}
